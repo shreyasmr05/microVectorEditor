@@ -1,0 +1,5 @@
+/Users/shreyasmr05/Desktop/COP1/build/CMakeFiles/COP1.dir
+/Users/shreyasmr05/Desktop/COP1/build/CMakeFiles/edit_cache.dir
+/Users/shreyasmr05/Desktop/COP1/build/CMakeFiles/rebuild_cache.dir
+/Users/shreyasmr05/Desktop/COP1/build/CMakeFiles/COP1_autogen_timestamp_deps.dir
+/Users/shreyasmr05/Desktop/COP1/build/CMakeFiles/COP1_autogen.dir

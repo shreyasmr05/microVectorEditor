@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_COP1_FILE /Users/shreyasmr05/Desktop/COP1/build/COP1.app/Contents/MacOS/COP1)
+set(__QT_DEPLOY_TARGET_COP1_TYPE EXECUTABLE)
